@@ -1,0 +1,21 @@
+{
+  "name": "شركة تمارا لإدارة التقنية والمشاريع",
+  "short_name": "تمارا TAMARA",
+  "description": "حلول برمجية سحابية متكاملة للشركات: صيانتي برو، تمارا للموارد البشرية HR، وتمارا لطلبات الشراء والاعتمادات PO.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1D63DC",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./assets/tamara-logo.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
