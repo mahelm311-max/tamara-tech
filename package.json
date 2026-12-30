@@ -1,0 +1,13 @@
+{
+  "name": "tamara-tech-website",
+  "version": "2.5.0",
+  "private": true,
+  "description": "TAMARA Technology & Project Management official static website server for Cloud Run",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

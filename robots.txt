@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tamara-tech.pages.dev/sitemap.xml
+Sitemap: https://tamara-tech.cloud.run/sitemap.xml
